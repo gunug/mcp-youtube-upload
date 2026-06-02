@@ -1,6 +1,7 @@
 # OAuth 인증 파일 — 절대 커밋 금지
 client_secret.json
 token.json
+token_backup*.json
 *.json.bak
 
 # Python
